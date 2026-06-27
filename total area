@@ -1,0 +1,6 @@
+length = 92
+width = 48.8
+
+total_area = length * width
+
+print(total_area)
